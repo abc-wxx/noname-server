@@ -1,6 +1,6 @@
 name = "noname"
 main = "worker.js"
-compatibility_date = "2025-09-01"
+compatibility_date = "2026-10-18"
 
 # 所有 WebSocket 连接共享同一个 Durable Object，作为全局联机大厅
 [[durable_objects.bindings]]

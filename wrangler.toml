@@ -1,12 +1,11 @@
 name = "noname"
 main = "worker.js"
-compatibility_date = "2026-10-18"
+compatibility_date = "2026-08-01"
 
-# 所有 WebSocket 连接共享同一个 Durable Object，作为全局联机大厅
 [[durable_objects.bindings]]
 name = "HUB"
 class_name = "HallHub"
 
 [[migrations]]
 tag = "v1"
-new_classes = ["HallHub"]
+new_sqlite_classes = ["HallHub"]
